@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1001,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1002,
+    "full_name": "Kotlin/kotlinx.coroutines",
+    "description": "Library support for Kotlin coroutines",
+    "stargazers_count": 13200,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1003,
+    "full_name": "android/compose-samples",
+    "description": "Official Jetpack Compose samples",
+    "stargazers_count": 17600,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1004,
+    "full_name": "square/retrofit",
+    "description": "A type-safe HTTP client for Android and Java",
+    "stargazers_count": 42700,
+    "language": "Java"
+  },
+  {
+    "id": 1005,
+    "full_name": "square/okhttp",
+    "description": "Square’s meticulous HTTP client for JVM, Android, and GraalVM",
+    "stargazers_count": 45700,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1006,
+    "full_name": "bumptech/glide",
+    "description": "An image loading and caching library for Android",
+    "stargazers_count": 25700,
+    "language": "Java"
+  },
+  {
+    "id": 1007,
+    "full_name": "coil-kt/coil",
+    "description": "Image loading for Android backed by Kotlin Coroutines",
+    "stargazers_count": 11200,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1008,
+    "full_name": "InsertKoinIO/koin",
+    "description": "Pragmatic lightweight dependency injection framework for Kotlin",
+    "stargazers_count": 9800,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1009,
+    "full_name": "android/architecture-components-samples",
+    "description": "Samples for Android Architecture Components",
+    "stargazers_count": 16800,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1010,
+    "full_name": "google/dagger",
+    "description": "A fast dependency injector for Java and Android",
+    "stargazers_count": 17900,
+    "language": "Java"
+  },
+  {
+    "id": 1011,
+    "full_name": "android/nowinandroid",
+    "description": "A fully functional Android app built entirely with Kotlin and Jetpack Compose",
+    "stargazers_count": 19200,
+    "language": "Kotlin"
+  },
+  {
+    "id": 1012,
+    "full_name": "facebook/react",
+    "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces",
+    "stargazers_count": 221000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1013,
+    "full_name": "vuejs/vue",
+    "description": "This is the repo for Vue 2",
+    "stargazers_count": 208000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1014,
+    "full_name": "vuejs/core",
+    "description": "Vue 3 core",
+    "stargazers_count": 47000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1015,
+    "full_name": "angular/angular",
+    "description": "The modern web developer’s platform",
+    "stargazers_count": 96000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1016,
+    "full_name": "sveltejs/svelte",
+    "description": "Cybernetically enhanced web apps",
+    "stargazers_count": 79000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1017,
+    "full_name": "vercel/next.js",
+    "description": "The React Framework",
+    "stargazers_count": 129000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1018,
+    "full_name": "nuxt/nuxt",
+    "description": "The Intuitive Vue Framework",
+    "stargazers_count": 55000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1019,
+    "full_name": "nestjs/nest",
+    "description": "A progressive Node.js framework for building efficient server-side applications",
+    "stargazers_count": 68000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1020,
+    "full_name": "expressjs/express",
+    "description": "Fast, unopinionated, minimalist web framework for node",
+    "stargazers_count": 66000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1021,
+    "full_name": "nodejs/node",
+    "description": "Node.js JavaScript runtime",
+    "stargazers_count": 109000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1022,
+    "full_name": "denoland/deno",
+    "description": "A modern runtime for JavaScript and TypeScript",
+    "stargazers_count": 98000,
+    "language": "Rust"
+  },
+  {
+    "id": 1023,
+    "full_name": "microsoft/TypeScript",
+    "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output",
+    "stargazers_count": 103000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1024,
+    "full_name": "webpack/webpack",
+    "description": "A bundler for javascript and friends",
+    "stargazers_count": 65000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1025,
+    "full_name": "vitejs/vite",
+    "description": "Next generation frontend tooling",
+    "stargazers_count": 68000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1026,
+    "full_name": "rollup/rollup",
+    "description": "Next-generation ES module bundler",
+    "stargazers_count": 25000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1027,
+    "full_name": "babel/babel",
+    "description": "Babel is a compiler for writing next generation JavaScript",
+    "stargazers_count": 43000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1028,
+    "full_name": "eslint/eslint",
+    "description": "Find and fix problems in your JavaScript code",
+    "stargazers_count": 25600,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1029,
+    "full_name": "prettier/prettier",
+    "description": "Prettier is an opinionated code formatter",
+    "stargazers_count": 50000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1030,
+    "full_name": "jestjs/jest",
+    "description": "Delightful JavaScript Testing",
+    "stargazers_count": 44000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1031,
+    "full_name": "vitest-dev/vitest",
+    "description": "Next generation testing framework powered by Vite",
+    "stargazers_count": 15000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1032,
+    "full_name": "cypress-io/cypress",
+    "description": "Fast, easy and reliable testing for anything that runs in a browser",
+    "stargazers_count": 47000,
+    "language": "JavaScript"
+  },
+  {
+    "id": 1033,
+    "full_name": "microsoft/playwright",
+    "description": "Playwright is a framework for Web Testing and Automation",
+    "stargazers_count": 71000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1034,
+    "full_name": "puppeteer/puppeteer",
+    "description": "Headless Chrome Node.js API",
+    "stargazers_count": 90000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1035,
+    "full_name": "python/cpython",
+    "description": "The Python programming language",
+    "stargazers_count": 67000,
+    "language": "Python"
+  },
+  {
+    "id": 1036,
+    "full_name": "pallets/flask",
+    "description": "The Python micro framework for building web applications",
+    "stargazers_count": 69000,
+    "language": "Python"
+  },
+  {
+    "id": 1037,
+    "full_name": "django/django",
+    "description": "The Web framework for perfectionists with deadlines",
+    "stargazers_count": 83000,
+    "language": "Python"
+  },
+  {
+    "id": 1038,
+    "full_name": "fastapi/fastapi",
+    "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+    "stargazers_count": 82000,
+    "language": "Python"
+  },
+  {
+    "id": 1039,
+    "full_name": "psf/requests",
+    "description": "A simple, yet elegant, HTTP library",
+    "stargazers_count": 53000,
+    "language": "Python"
+  },
+  {
+    "id": 1040,
+    "full_name": "numpy/numpy",
+    "description": "The fundamental package for scientific computing with Python",
+    "stargazers_count": 29000,
+    "language": "Python"
+  },
+  {
+    "id": 1041,
+    "full_name": "pandas-dev/pandas",
+    "description": "Flexible and powerful data analysis / manipulation library for Python",
+    "stargazers_count": 45000,
+    "language": "Python"
+  },
+  {
+    "id": 1042,
+    "full_name": "scikit-learn/scikit-learn",
+    "description": "Machine Learning in Python",
+    "stargazers_count": 62000,
+    "language": "Python"
+  },
+  {
+    "id": 1043,
+    "full_name": "keras-team/keras",
+    "description": "Deep Learning for humans",
+    "stargazers_count": 62000,
+    "language": "Python"
+  },
+  {
+    "id": 1044,
+    "full_name": "pytorch/pytorch",
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "stargazers_count": 86000,
+    "language": "Python"
+  },
+  {
+    "id": 1045,
+    "full_name": "tensorflow/tensorflow",
+    "description": "An Open Source Machine Learning Framework for Everyone",
+    "stargazers_count": 187000,
+    "language": "C++"
+  },
+  {
+    "id": 1046,
+    "full_name": "apache/spark",
+    "description": "Apache Spark - A unified analytics engine for large-scale data processing",
+    "stargazers_count": 39700,
+    "language": "Scala"
+  },
+  {
+    "id": 1047,
+    "full_name": "jupyter/notebook",
+    "description": "Jupyter Interactive Notebook",
+    "stargazers_count": 11400,
+    "language": "Python"
+  },
+  {
+    "id": 1048,
+    "full_name": "jupyterlab/jupyterlab",
+    "description": "JupyterLab computational environment",
+    "stargazers_count": 15000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1049,
+    "full_name": "ansible/ansible",
+    "description": "Ansible is a radically simple IT automation platform",
+    "stargazers_count": 64000,
+    "language": "Python"
+  },
+  {
+    "id": 1050,
+    "full_name": "home-assistant/core",
+    "description": "Open source home automation that puts local control and privacy first",
+    "stargazers_count": 77000,
+    "language": "Python"
+  },
+  {
+    "id": 1051,
+    "full_name": "golang/go",
+    "description": "The Go programming language",
+    "stargazers_count": 126000,
+    "language": "Go"
+  },
+  {
+    "id": 1052,
+    "full_name": "gin-gonic/gin",
+    "description": "Gin is a web framework written in Go",
+    "stargazers_count": 79000,
+    "language": "Go"
+  },
+  {
+    "id": 1053,
+    "full_name": "gohugoio/hugo",
+    "description": "The world’s fastest framework for building websites",
+    "stargazers_count": 76000,
+    "language": "Go"
+  },
+  {
+    "id": 1054,
+    "full_name": "kubernetes/kubernetes",
+    "description": "Production-Grade Container Scheduling and Management",
+    "stargazers_count": 113000,
+    "language": "Go"
+  },
+  {
+    "id": 1055,
+    "full_name": "helm/helm",
+    "description": "The Kubernetes Package Manager",
+    "stargazers_count": 28000,
+    "language": "Go"
+  },
+  {
+    "id": 1056,
+    "full_name": "prometheus/prometheus",
+    "description": "The Prometheus monitoring system and time series database",
+    "stargazers_count": 59000,
+    "language": "Go"
+  },
+  {
+    "id": 1057,
+    "full_name": "grafana/grafana",
+    "description": "The open and composable observability and data visualization platform",
+    "stargazers_count": 66000,
+    "language": "TypeScript"
+  },
+  {
+    "id": 1058,
+    "full_name": "containerd/containerd",
+    "description": "An open and reliable container runtime",
+    "stargazers_count": 18000,
+    "language": "Go"
+  },
+  {
+    "id": 1059,
+    "full_name": "moby/moby",
+    "description": "Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
+    "stargazers_count": 69000,
+    "language": "Go"
+  },
+  {
+    "id": 1060,
+    "full_name": "cli/cli",
+    "description": "GitHub’s official command line tool",
+    "stargazers_count": 39000,
+    "language": "Go"
+  },
+  {
+    "id": 1061,
+    "full_name": "rust-lang/rust",
+    "description": "Empowering everyone to build reliable and efficient software",
+    "stargazers_count": 98000,
+    "language": "Rust"
+  },
+  {
+    "id": 1062,
+    "full_name": "tokio-rs/tokio",
+    "description": "A runtime for writing reliable asynchronous applications with Rust",
+    "stargazers_count": 26000,
+    "language": "Rust"
+  },
+  {
+    "id": 1063,
+    "full_name": "serde-rs/serde",
+    "description": "Serialization framework for Rust",
+    "stargazers_count": 9500,
+    "language": "Rust"
+  },
+  {
+    "id": 1064,
+    "full_name": "bevyengine/bevy",
+    "description": "A refreshingly simple data-driven game engine built in Rust",
+    "stargazers_count": 38000,
+    "language": "Rust"
+  },
+  {
+    "id": 1065,
+    "full_name": "tauri-apps/tauri",
+    "description": "Build smaller, faster, and more secure desktop applications with a web frontend",
+    "stargazers_count": 84000,
+    "language": "Rust"
+  },
+  {
+    "id": 1066,
+    "full_name": "sharkdp/bat",
+    "description": "A cat clone with wings",
+    "stargazers_count": 50000,
+    "language": "Rust"
+  },
+  {
+    "id": 1067,
+    "full_name": "BurntSushi/ripgrep",
+    "description": "ripgrep recursively searches directories for a regex pattern",
+    "stargazers_count": 53000,
+    "language": "Rust"
+  },
+  {
+    "id": 1068,
+    "full_name": "starship/starship",
+    "description": "The minimal, blazing-fast, and infinitely customizable prompt for any shell",
+    "stargazers_count": 50000,
+    "language": "Rust"
+  },
+  {
+    "id": 1069,
+    "full_name": "astral-sh/uv",
+    "description": "An extremely fast Python package and project manager, written in Rust",
+    "stargazers_count": 52000,
+    "language": "Rust"
+  },
+  {
+    "id": 1070,
+    "full_name": "servo/servo",
+    "description": "The Servo Browser Engine",
+    "stargazers_count": 26000,
+    "language": "Rust"
+  },
+  {
+    "id": 1071,
+    "full_name": "torvalds/linux",
+    "description": "Linux kernel source tree",
+    "stargazers_count": 192000,
+    "language": "C"
+  },
+  {
+    "id": 1072,
+    "full_name": "git/git",
+    "description": "Git Source Code Mirror",
+    "stargazers_count": 54000,
+    "language": "C"
+  },
+  {
+    "id": 1073,
+    "full_name": "neovim/neovim",
+    "description": "Vim-fork focused on extensibility and usability",
+    "stargazers_count": 89000,
+    "language": "Lua"
+  },
+  {
+    "id": 1074,
+    "full_name": "redis/redis",
+    "description": "For developers, who are building real-time AI apps, fast",
+    "stargazers_count": 69000,
+    "language": "C"
+  },
+  {
+    "id": 1075,
+    "full_name": "php/php-src",
+    "description": "The PHP Interpreter",
+    "stargazers_count": 39000,
+    "language": "C"
+  },
+  {
+    "id": 1076,
+    "full_name": "laravel/laravel",
+    "description": "Laravel is a web application framework with expressive, elegant syntax",
+    "stargazers_count": 79000,
+    "language": "PHP"
+  },
+  {
+    "id": 1077,
+    "full_name": "symfony/symfony",
+    "description": "The Symfony PHP framework",
+    "stargazers_count": 30000,
+    "language": "PHP"
+  },
+  {
+    "id": 1078,
+    "full_name": "composer/composer",
+    "description": "Dependency Manager for PHP",
+    "stargazers_count": 30000,
+    "language": "PHP"
+  },
+  {
+    "id": 1079,
+    "full_name": "WordPress/wordpress-develop",
+    "description": "WordPress Develop, Git-ified SVN repo",
+    "stargazers_count": 2900,
+    "language": "PHP"
+  },
+  {
+    "id": 1080,
+    "full_name": "drupal/drupal",
+    "description": "Drupal is an open source CMS platform",
+    "stargazers_count": 4300,
+    "language": "PHP"
+  },
+  {
+    "id": 1081,
+    "full_name": "openjdk/jdk",
+    "description": "JDK main-line development",
+    "stargazers_count": 22000,
+    "language": "Java"
+  },
+  {
+    "id": 1082,
+    "full_name": "spring-projects/spring-boot",
+    "description": "Spring Boot helps you to create production-grade Spring-based Applications that you can run",
+    "stargazers_count": 77000,
+    "language": "Java"
+  },
+  {
+    "id": 1083,
+    "full_name": "spring-projects/spring-framework",
+    "description": "Spring Framework",
+    "stargazers_count": 58000,
+    "language": "Java"
+  },
+  {
+    "id": 1084,
+    "full_name": "elastic/elasticsearch",
+    "description": "Free and Open Source, Distributed, RESTful Search Engine",
+    "stargazers_count": 72000,
+    "language": "Java"
+  },
+  {
+    "id": 1085,
+    "full_name": "apache/kafka",
+    "description": "Mirror of Apache Kafka",
+    "stargazers_count": 31000,
+    "language": "Java"
+  },
+  {
+    "id": 1086,
+    "full_name": "ReactiveX/RxJava",
+    "description": "Reactive Extensions for the JVM",
+    "stargazers_count": 48000,
+    "language": "Java"
+  },
+  {
+    "id": 1087,
+    "full_name": "iluwatar/java-design-patterns",
+    "description": "Design patterns implemented in Java",
+    "stargazers_count": 93000,
+    "language": "Java"
+  },
+  {
+    "id": 1088,
+    "full_name": "SeleniumHQ/selenium",
+    "description": "A browser automation framework and ecosystem",
+    "stargazers_count": 33000,
+    "language": "Java"
+  },
+  {
+    "id": 1089,
+    "full_name": "grpc/grpc-java",
+    "description": "The Java gRPC implementation",
+    "stargazers_count": 12000,
+    "language": "Java"
+  },
+  {
+    "id": 1090,
+    "full_name": "bazelbuild/bazel",
+    "description": "a fast, scalable, multi-language and extensible build system",
+    "stargazers_count": 24000,
+    "language": "Java"
+  },
+  {
+    "id": 1091,
+    "full_name": "dotnet/runtime",
+    "description": ".NET is a cross-platform runtime for cloud, mobile, desktop, and IoT apps",
+    "stargazers_count": 16000,
+    "language": "C#"
+  },
+  {
+    "id": 1092,
+    "full_name": "dotnet/aspnetcore",
+    "description": "ASP.NET Core is a cross-platform .NET framework for building modern cloud-based web applications",
+    "stargazers_count": 37000,
+    "language": "C#"
+  },
+  {
+    "id": 1093,
+    "full_name": "dotnet/efcore",
+    "description": "Modern object-database mapper for .NET",
+    "stargazers_count": 14500,
+    "language": "C#"
+  },
+  {
+    "id": 1094,
+    "full_name": "PowerShell/PowerShell",
+    "description": "PowerShell for every system",
+    "stargazers_count": 48000,
+    "language": "C#"
+  },
+  {
+    "id": 1095,
+    "full_name": "AvaloniaUI/Avalonia",
+    "description": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML",
+    "stargazers_count": 28000,
+    "language": "C#"
+  },
+  {
+    "id": 1096,
+    "full_name": "Unity-Technologies/UnityCsReference",
+    "description": "Unity C# reference source code",
+    "stargazers_count": 11000,
+    "language": "C#"
+  },
+  {
+    "id": 1097,
+    "full_name": "docker/compose",
+    "description": "Define and run multi-container applications with Docker",
+    "stargazers_count": 35000,
+    "language": "Go"
+  },
+  {
+    "id": 1098,
+    "full_name": "docker/cli",
+    "description": "The Docker CLI",
+    "stargazers_count": 17000,
+    "language": "Go"
+  },
+  {
+    "id": 1099,
+    "full_name": "openai/openai-python",
+    "description": "The official Python library for the OpenAI API",
+    "stargazers_count": 26000,
+    "language": "Python"
+  },
+  {
+    "id": 1100,
+    "full_name": "openai/openai-cookbook",
+    "description": "Examples and guides for using the OpenAI API",
+    "stargazers_count": 65000,
+    "language": "Jupyter Notebook"
+  }
+]
