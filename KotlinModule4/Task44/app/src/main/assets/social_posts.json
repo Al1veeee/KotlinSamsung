@@ -1,0 +1,10 @@
+[
+  {"id":1,"userId":1,"title":"Красивый закат сегодня","body":"Смотрите, какой цвет неба...","avatarUrl":"https://i.pravatar.cc/150?img=1"},
+  {"id":2,"userId":2,"title":"Новый кофе-мастер-класс","body":"Приходите все!","avatarUrl":"https://i.pravatar.cc/150?img=2"},
+  {"id":3,"userId":3,"title":"Утренний бег","body":"5 км до работы — бодрит.","avatarUrl":"https://i.pravatar.cc/150?img=3"},
+  {"id":4,"userId":4,"title":"Книга недели","body":"Советую прочитать новую фантастику.","avatarUrl":"https://i.pravatar.cc/150?img=4"},
+  {"id":5,"userId":5,"title":"Плейлист дня","body":"Собрал треки для продуктивности.","avatarUrl":"https://i.pravatar.cc/150?img=5"},
+  {"id":6,"userId":6,"title":"Домашняя пицца","body":"Экспериментирую с тестом.","avatarUrl":"https://i.pravatar.cc/150?img=6"},
+  {"id":7,"userId":7,"title":"Фото с прогулки","body":"Парк сегодня особенно красивый.","avatarUrl":"https://i.pravatar.cc/150?img=7"},
+  {"id":8,"userId":8,"title":"Новый pet-проект","body":"Пишу приложение на Compose!","avatarUrl":"https://i.pravatar.cc/150?img=8"}
+]

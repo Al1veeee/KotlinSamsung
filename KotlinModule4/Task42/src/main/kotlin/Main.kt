@@ -5,91 +5,90 @@ import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
-import kotlinx.coroutines.withTimeout
 import kotlinx.coroutines.withTimeoutOrNull
 import java.io.File
 import java.security.MessageDigest
 import kotlin.system.measureTimeMillis
-import kotlin.time.measureTime
 
 fun main(args: Array<String>) = runBlocking {
-    val JsonPath = "C:\\Users\\alide\\IdeaProjects\\Task4.2\\src\\main\\resources" // Создаём путь до директории
-    val timeoutSeconds = 10L // 10 секунд
+    // TIP: Use System.getProperty("user.home") to make it work on any user
+    // Or correct "alide" to "Al1veeee"
+    val projectDir = System.getProperty("user.dir") // Gets the current project directory usually
+    val jsonPath = "$projectDir\\src\\main\\resources"
 
-    val time = measureTimeMillis {
+    // Alternatively, hardcode the correct user:
+    // val jsonPath = "C:\\Users\\Al1veeee\\IdeaProjects\\Task4.2\\src\\main\\resources"
 
-        // Таймаут всей операции
-        // result / null
-        val result = withTimeoutOrNull(timeoutSeconds * 1000) {
-            findDuplicates(JsonPath)
+    val timeoutSeconds = 10L
+
+    try {
+        val time = measureTimeMillis {
+            val result = withTimeoutOrNull(timeoutSeconds * 1000) {
+                findDuplicates(jsonPath)
+            }
+
+            if (result == null) {
+                println("The search was cancelled due to a timeout")
+            } else {
+                printDuplicates(result)
+            }
         }
+        println("Execution Time: ${time / 1000.0} sec.") // Use double for better precision
 
-        if (result == null) {
-            println("The search was cancelled due to a timeout")
-        } else {
-            printDuplicates(result)
-        }
+    } catch (e: Exception) {
+        // This catches the "Directory is not found" or any file access errors
+        println("Error occurred: ${e.message}")
     }
-
-    println("Execution Time: ${time / 1000} sec.")
 }
 
-suspend fun findDuplicates(JsonPath: String): Map<String, List<File>> = coroutineScope { // Хэш + Список файлов дубликатов
+suspend fun findDuplicates(jsonPath: String): Map<String, List<File>> = coroutineScope {
+    val rootDir = File(jsonPath)
 
-    // Указываем путь файлу к директории
-    val rootDir = File(JsonPath)
-
-    // Проверка наличия директории
     if (!rootDir.exists() || !rootDir.isDirectory) {
-        throw IllegalArgumentException("Directory is not found")
+        throw IllegalArgumentException("Directory is not found: $jsonPath")
     }
 
-    // Рекурсивный обход всех вложенных папок
     val jsonFiles = rootDir.walkTopDown()
         .filter { it.isFile && it.extension.lowercase() == "json" }
         .toList()
 
+    if (jsonFiles.isEmpty()) {
+        println("No JSON files found in directory.")
+        return@coroutineScope emptyMap()
+    }
+
     val deferredHashes = jsonFiles.map { file ->
-        async (Dispatchers.IO) {
+        async(Dispatchers.IO) {
             val hash = computeSha256(file)
             hash to file
         }
     }
 
-    val hashResults = deferredHashes.awaitAll()
-
-    // Группировка по хэшу
-    hashResults
+    deferredHashes.awaitAll()
         .groupBy({ it.first }, { it.second })
-        .filter { it.value.size > 1 } // только дубликаты
+        .filter { it.value.size > 1 }
 }
 
 suspend fun computeSha256(file: File): String = withContext(Dispatchers.IO) {
-
-    val digest = MessageDigest.getInstance("SHA-256") // Перевод в численное представление 64 hex
-
+    val digest = MessageDigest.getInstance("SHA-256")
     file.inputStream().use { input ->
-        val buffer = ByteArray(8192) // 8 кб буфер примерно для 100 файлов
+        val buffer = ByteArray(8192)
         var bytesRead: Int
-
         while (input.read(buffer).also { bytesRead = it } != -1) {
-            ensureActive() // проверка отмены
+            ensureActive()
             digest.update(buffer, 0, bytesRead)
         }
     }
-
     digest.digest().joinToString("") { "%02x".format(it) }
 }
 
 fun printDuplicates(duplicates: Map<String, List<File>>) {
-
     if (duplicates.isEmpty()) {
-        println("Duplicates is not found")
+        println("No duplicates found.")
         return
     }
 
-    println("Group of duplicates is found:\n")
-
+    println("Found ${duplicates.size} groups of duplicates:\n")
     duplicates.forEach { (hash, files) ->
         println("SHA-256: $hash")
         files.forEach { println("   ${it.absolutePath}") }
