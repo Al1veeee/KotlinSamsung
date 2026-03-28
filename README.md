@@ -211,6 +211,6 @@ git clone https://github.com/Al1veeee/KotlinSamsung.git
 
 ## Автор
 
-Репозиторий создан Алиной в рамках учебной практики по Kotlin и Android-разработке.
+Репозиторий создан Дени в рамках учебной практики по Kotlin и Android-разработке.
 
 GitHub: [Al1veeee](https://github.com/Al1veeee)
