@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Купить продукты",
+    "description": "Молоко, овощи и хлеб для ужина",
+    "isCompleted": false
+  },
+  {
+    "title": "Закрыть практику по модулю 5",
+    "description": "Проверить Task55-Task58 и подготовить итоговую сдачу",
+    "isCompleted": true
+  },
+  {
+    "title": "Записаться на тренировку",
+    "description": "Уточнить свободное время на вечер",
+    "isCompleted": false
+  }
+]
